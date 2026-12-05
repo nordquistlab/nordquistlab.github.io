@@ -25,15 +25,15 @@ author:
   name             : "Erik Nordquist"
   avatar           : "profile.jpg"
   pronouns         : "he/him"
-  bio              : "Postdoctoral Research Fellow" 
-  location         : "Colorado Springs, CO"
+  bio              : "Assistant Professor of Chemistry and Biochemistry"
   employer         : "Colorado College"
+  location         : #"Colorado Springs, CO"
   uri              : #"eriknordquist.com"
 
   # Academic websites
   orcid            : "http://orcid.org/0000-0001-9139-0152"
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=50NIkf0AAAAJ"
-  email            : "enordquist@rx.umaryland.edu" #"erikbnordquist@gmail.com"
+  email            : "erikbnordquist gmail com"
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile

@@ -1,0 +1,487 @@
+
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+
+<meta charset="utf-8">
+
+
+
+<!-- begin SEO -->
+
+
+
+
+
+
+
+
+
+<title>vi - VIsual editor - Erik Nordquist</title>
+
+
+
+<meta name="description" content="my preferred editor for writing text files, scripts, and websites">
+
+
+
+
+
+  <meta property="article:published_time" content="2025-12-23T22:52:23-05:00">
+
+
+
+  <link rel="canonical" href="http://localhost:4000/wiki/bash/editors/vi/">
+
+
+
+
+
+  
+
+  
+
+
+
+
+
+
+  <script type="application/ld+json">
+    {
+      "@context" : "http://schema.org",
+      "@type" : "Person",
+      "name" : "Erik Nordquist",
+      "url" : "http://localhost:4000",
+      "sameAs" : null
+    }
+  </script>
+
+
+
+  <meta name="google-site-verification" content="XMDyCXHz5iTsxhJEKqFysPiwsdRQHa2G28LEOhuiuUI" />
+
+
+
+
+  <meta name="yandex-verification" content="a90237c6d4ab2595">
+
+<!-- end SEO -->
+
+<!-- Open Graph protocol data (https://ogp.me/), used by social media -->
+<meta property="og:locale" content="en-US">
+<meta property="og:site_name" content="Erik Nordquist"> 
+<meta property="og:title" content="vi - VIsual editor">
+
+  <meta property="og:type" content="article">
+
+
+  <meta property="og:description" name="description" content="my preferred editor for writing text files, scripts, and websites">
+
+
+  <meta property="og:url" content="http://localhost:4000/wiki/bash/editors/vi/">
+
+
+
+
+
+<!-- end Open Graph protocol -->
+
+<link href="http://localhost:4000/feed.xml" type="application/atom+xml" rel="alternate" title="Erik Nordquist Feed">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="http://localhost:4000/assets/css/main.css">
+
+    
+
+<!-- start custom head snippets -->
+
+<!-- Free Font Awesome 7 delivery mechanism -->
+<script src="https://kit.fontawesome.com/33cbdefaa7.js" crossorigin="anonymous"></script>
+
+<!-- NGLViewer -->
+<script src="https://unpkg.com/ngl@latest/dist/ngl.js"></script>
+
+<!-- Support for Academicons -->
+<link rel="stylesheet" href="http://localhost:4000/assets/css/academicons.css"/>
+
+<!-- favicon -->
+<link rel="apple-touch-icon" sizes="57x57" href="http://localhost:4000/images/favicon/apple-touch-icon-57x57.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="60x60" href="http://localhost:4000/images/favicon/apple-touch-icon-60x60.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="72x72" href="http://localhost:4000/images/favicon/apple-touch-icon-72x72.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="76x76" href="http://localhost:4000/images/favicon/apple-touch-icon-76x76.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="114x114" href="http://localhost:4000/images/favicon/apple-touch-icon-114x114.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="120x120" href="http://localhost:4000/images/favicon/apple-touch-icon-120x120.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="144x144" href="http://localhost:4000/images/favicon/apple-touch-icon-144x144.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="152x152" href="http://localhost:4000/images/favicon/apple-touch-icon-152x152.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="180x180" href="http://localhost:4000/images/favicon/apple-touch-icon-180x180.png?v=M44lzPylqQ">
+<link rel="icon" type="image/png" href="http://localhost:4000/images/favicon/favicon-32x32.png?v=M44lzPylqQ" sizes="32x32">
+<link rel="icon" type="image/png" href="http://localhost:4000/images/favicon/android-chrome-192x192.png?v=M44lzPylqQ" sizes="192x192">
+<link rel="icon" type="image/png" href="http://localhost:4000/images/favicon/favicon-96x96.png?v=M44lzPylqQ" sizes="96x96">
+<link rel="icon" type="image/png" href="http://localhost:4000/images/favicon/favicon-16x16.png?v=M44lzPylqQ" sizes="16x16">
+<link rel="manifest" href="http://localhost:4000/images/manifest.json?v=M44lzPylqQ">
+<link rel="mask-icon" href="http://localhost:4000/images/safari-pinned-tab.svg?v=M44lzPylqQ" color="#000000">
+
+<!-- end custom head snippets -->
+
+  </head>
+
+  <body>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+    
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <button><span class="navicon"></span></button>
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="http://localhost:4000/">Erik Nordquist</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/research/">Research</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/publications/">Publications</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/teaching/">Teaching</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/cv/">CV</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/news/">News</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/wiki/">Wiki</a></li>
+          
+          <li id="theme-toggle" class="masthead__menu-item persist tail">
+            <a role="button" aria-labelledby="theme-icon"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="Light/Dark mode"></i></a>
+          </li>
+        </ul>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    
+
+
+
+<div id="main" role="main">
+  
+
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="http://schema.org/Person">
+
+  <div class="author__avatar">
+    
+    	<img src="http://localhost:4000/images/profile.jpg" class="author__avatar" alt="Erik Nordquist"  fetchpriority="high" />
+    
+  </div>
+
+  <div class="author__content">
+    <h3 class="author__name">Erik Nordquist</h3>
+    
+    <p class="author__bio">Postdoctoral Research Fellow</p>
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      <!-- Font Awesome icons / Biographic information  -->
+      
+      
+        <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>UM Baltimore</li>
+      
+      
+      
+        <li><a href="mailto:enordquist@rx.umaryland.edu"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>Email</a></li>
+      
+
+      <!-- Font Awesome and Academicons icons / Academic websites -->
+      
+            
+      
+        <li><a href="https://scholar.google.com/citations?hl=en&user=50NIkf0AAAAJ"><i class="ai ai-google-scholar ai-fw icon-pad-right"></i>Google Scholar</a></li>
+      
+            
+      
+      
+        <li><a href="http://orcid.org/0000-0001-9139-0152"><i class="ai ai-orcid ai-fw icon-pad-right"></i>ORCID</a></li>
+      
+                              
+      
+      
+      
+      
+      
+
+      <!-- Font Awesome icons / Repositories and software development -->
+      
+            
+            
+      
+        <li><a href="https://github.com/enordquist"><i class="fab fa-fw fa-github icon-pad-right" aria-hidden="true"></i>GitHub</a></li>
+      
+            
+            
+
+      <!-- Font Awesome icons / Social media -->
+              
+      
+      
+            
+      
+                  
+                  
+      
+            
+            
+      
+        <li><a href="https://www.linkedin.com/in/erik-nordquist"><i class="fab fa-fw fa-linkedin icon-pad-right" aria-hidden="true"></i>LinkedIn</a></li>
+            
+      
+            
+                  
+            
+      
+            
+            
+      
+              
+      
+                      
+      
+      
+        <li><a href="https://www.youtube.com/@eriknordquist"><i class="fab fa-fw fa-youtube icon-pad-right" aria-hidden="true"></i>YouTube</a></li>
+      
+            
+    </ul>
+  </div>
+</div>
+
+  
+  </div>
+
+
+  <!-- Begin content block -->
+  <div class="archive">
+    
+
+      <h1 class="page__title">vi - VIsual editor</h1>
+      
+        
+        <a href="/wiki/bash/editors/">↑ Up</a>
+      
+
+    
+    <p>My shell-based visual editor of choice is <code class="language-plaintext highlighter-rouge">vi</code>. It is a very powerful and ubiquitous tool, but involves an initial learning curve. The content of this entire website was written/edited inside of <code class="language-plaintext highlighter-rouge">vi</code>. Note that you can save your preferred configuration in the user config file <code class="language-plaintext highlighter-rouge">~/.vimrc</code>.</p>
+
+<p>For a good primer, enter the command <code class="language-plaintext highlighter-rouge">vimtutor</code> into the shell, and you will be given an interactive tutorial in <code class="language-plaintext highlighter-rouge">vi</code>.
+From there, I recommend practice, and referencing this keybinding cheatsheet:</p>
+
+<h3 id="cursor-movement">Cursor movement</h3>
+<p><code class="language-plaintext highlighter-rouge">h</code> - move left <br />
+<code class="language-plaintext highlighter-rouge">j</code> - move down<br />
+<code class="language-plaintext highlighter-rouge">k</code> - move up<br />
+<code class="language-plaintext highlighter-rouge">l</code> - move right<br />
+<code class="language-plaintext highlighter-rouge">w</code> - jump by start of words (punctuation considered words)<br />
+<code class="language-plaintext highlighter-rouge">W</code> - jump by words (spaces separate words)<br />
+<code class="language-plaintext highlighter-rouge">e</code> - jump to end of words (punctuation considered words)<br />
+<code class="language-plaintext highlighter-rouge">E</code> - jump to end of words (no punctuation)<br />
+<code class="language-plaintext highlighter-rouge">b</code> - jump backward by words (punctuation considered words)<br />
+<code class="language-plaintext highlighter-rouge">B</code> - jump backward by words (no punctuation)<br />
+<code class="language-plaintext highlighter-rouge">0</code> - (zero) start of line<br />
+<code class="language-plaintext highlighter-rouge">^</code> - first non-blank character of line<br />
+<code class="language-plaintext highlighter-rouge">$</code> - end of line<br />
+<code class="language-plaintext highlighter-rouge">a</code> - another test line<br />
+<code class="language-plaintext highlighter-rouge">G</code> - Go To command (prefix with number - <code class="language-plaintext highlighter-rouge">5G</code> goes to line 5)<br />
+<code class="language-plaintext highlighter-rouge">n</code> - Move to nth line of file<br />
+<code class="language-plaintext highlighter-rouge">H</code> - Move to top of screen<br />
+<code class="language-plaintext highlighter-rouge">M</code> - Move to middle of screen<br />
+<code class="language-plaintext highlighter-rouge">L</code> - Move to bottom of screen<br />
+<code class="language-plaintext highlighter-rouge">%</code> - Move to associated (), {}, [] i.e. find matching parenthesis<br />
+<code class="language-plaintext highlighter-rouge">fc</code> - Move forward  to next occurence of char <code class="language-plaintext highlighter-rouge">c</code> in line<br />
+<code class="language-plaintext highlighter-rouge">Fc</code> - Move backward to next occurence of char <code class="language-plaintext highlighter-rouge">c</code> in line<br /></p>
+
+<p><strong><em>Note</em></strong>: Prefix a cursor movement command with a number to repeat it. For example, <code class="language-plaintext highlighter-rouge">4j</code> moves down 4 lines.</p>
+
+<h3 id="insert-mode---insertingappending-text">Insert Mode - Inserting/Appending text</h3>
+<p><code class="language-plaintext highlighter-rouge">i</code> - start insert mode at cursor <br />
+<code class="language-plaintext highlighter-rouge">I</code> - insert at the beginning of the line <br />
+<code class="language-plaintext highlighter-rouge">a</code> - append after the cursor <br />
+<code class="language-plaintext highlighter-rouge">A</code> - append at the end of the line <br />
+<code class="language-plaintext highlighter-rouge">o</code> - open a blank line below <br />
+<code class="language-plaintext highlighter-rouge">O</code> - open a blank line above <br />
+<code class="language-plaintext highlighter-rouge">ea</code> - append at end of word <br />
+<code class="language-plaintext highlighter-rouge">Esc</code> - exit insert mode<br /></p>
+
+<h3 id="editing">Editing</h3>
+<p><code class="language-plaintext highlighter-rouge">r</code> - replace a single character (does not use insert mode)<br />
+<code class="language-plaintext highlighter-rouge">J</code> - join line below to the current one<br />
+<code class="language-plaintext highlighter-rouge">cc</code> - change (replace) an entire line<br />
+<code class="language-plaintext highlighter-rouge">cw</code> - change (replace) to the end of word<br />
+<code class="language-plaintext highlighter-rouge">ce</code> - change (replace) to the end of word<br />
+<code class="language-plaintext highlighter-rouge">c$</code> - change (replace) to the end of line<br />
+<code class="language-plaintext highlighter-rouge">s</code> - delete character at cursor and subsitute text<br />
+<code class="language-plaintext highlighter-rouge">S</code> - delete line at cursor and substitute text (same as <code class="language-plaintext highlighter-rouge">cc</code>)<br />
+<code class="language-plaintext highlighter-rouge">xp</code> - transpose two letters (delete and paste, technically)<br />
+<code class="language-plaintext highlighter-rouge">u</code> - undo<br />
+<code class="language-plaintext highlighter-rouge">U</code> - undo changes to the whole line<br />
+<code class="language-plaintext highlighter-rouge">.</code> - repeat last command<br /></p>
+
+<h3 id="marking-text-visual-mode">Marking text (visual mode)</h3>
+<p><code class="language-plaintext highlighter-rouge">v</code> - start visual mode, mark lines, do commands <br />
+<code class="language-plaintext highlighter-rouge">V</code> - start Linewise visual mode<br />
+<code class="language-plaintext highlighter-rouge">o</code> - move to other end of marked area<br />
+<code class="language-plaintext highlighter-rouge">Ctrl+v</code> - start visual block mode<br />
+<code class="language-plaintext highlighter-rouge">O</code> - move to Other corner of block<br />
+<code class="language-plaintext highlighter-rouge">aw</code> - mark a word<br />
+<code class="language-plaintext highlighter-rouge">ab</code> - mark a () block (with braces)<br />
+<code class="language-plaintext highlighter-rouge">aB</code> - mark a {} block (with brackets)<br />
+<code class="language-plaintext highlighter-rouge">ib</code> - mark an inner () block<br />
+<code class="language-plaintext highlighter-rouge">iB</code> - mark an inner {} block<br />
+<code class="language-plaintext highlighter-rouge">Esc</code> - exit visual mode<br /></p>
+
+<h3 id="highlighting">Highlighting</h3>
+<p><code class="language-plaintext highlighter-rouge">:noh</code> - turn off highlighting<br /></p>
+
+<h3 id="visual-commands">Visual commands</h3>
+<p><code class="language-plaintext highlighter-rouge">&gt;</code> - shift right<br />
+<code class="language-plaintext highlighter-rouge">&lt;</code> - shift left<br />
+<code class="language-plaintext highlighter-rouge">y</code> - yank (copy) marked text<br />
+<code class="language-plaintext highlighter-rouge">d</code> - delete marked text<br />
+<code class="language-plaintext highlighter-rouge">~</code> - switch case<br /></p>
+
+<h3 id="cut-and-paste">Cut and Paste</h3>
+<p><code class="language-plaintext highlighter-rouge">yy</code> - yank (copy) a lin<br />
+<code class="language-plaintext highlighter-rouge">2yy</code> - yank 2 line<br />
+<code class="language-plaintext highlighter-rouge">yw</code> - yank wor<br />
+<code class="language-plaintext highlighter-rouge">y$</code> - yank to end of lin<br />
+<code class="language-plaintext highlighter-rouge">p</code> - put (paste) the clipboard after curso<br />
+<code class="language-plaintext highlighter-rouge">P</code> - put (paste) before curso<br />
+<code class="language-plaintext highlighter-rouge">dd</code> - delete (cut) a lin<br />
+<code class="language-plaintext highlighter-rouge">dw</code> - delete (cut) the current wor<br />
+<code class="language-plaintext highlighter-rouge">D</code>  - delete after curser to end of lin<br />
+<code class="language-plaintext highlighter-rouge">x</code> - delete (cut) current characte<br /></p>
+
+<h3 id="exiting">Exiting</h3>
+<p><code class="language-plaintext highlighter-rouge">:w</code> - write (save) the file, but don’t exit<br />
+<code class="language-plaintext highlighter-rouge">:wq</code> - write (save) and quit<br />
+<code class="language-plaintext highlighter-rouge">:q</code> - quit (fails if anything has changed<br />
+<code class="language-plaintext highlighter-rouge">:q!</code> - quit and throw away change<br />
+<code class="language-plaintext highlighter-rouge">:x</code> - same as w<br />
+<code class="language-plaintext highlighter-rouge">:'&lt;,'&gt; w filename</code> - save the highlighted text into the filename, only need to type : with highlighted text<br /></p>
+
+<h3 id="searchreplace">Search/Replace</h3>
+<p><code class="language-plaintext highlighter-rouge">/pattern</code> - search for pattern<br />
+<code class="language-plaintext highlighter-rouge">?pattern</code> - search backward for pattern<br />
+<code class="language-plaintext highlighter-rouge">n</code> - repeat search in same direction<br />
+<code class="language-plaintext highlighter-rouge">N</code> - repeat search in opposite direction<br />
+<code class="language-plaintext highlighter-rouge">:%s/old/new/g</code> - replace all old with new throughout file (<code class="language-plaintext highlighter-rouge">%</code>) and multiple instances per line (<code class="language-plaintext highlighter-rouge">g</code>)<br />
+<code class="language-plaintext highlighter-rouge">:%s/old/new/gc</code> - replace all old with new throughout file with confirmation<br />
+<code class="language-plaintext highlighter-rouge">:s/old/new</code> - replace old with new, first instance on the line<br />
+<code class="language-plaintext highlighter-rouge">:n,m s/old/new/g</code> - replace <code class="language-plaintext highlighter-rouge">old</code> with <code class="language-plaintext highlighter-rouge">new</code> everywhere on lines <code class="language-plaintext highlighter-rouge">n</code> to <code class="language-plaintext highlighter-rouge">m</code><br /></p>
+
+<h3 id="opening-files-aka-buffers">Opening files (aka “buffers”)</h3>
+<p><code class="language-plaintext highlighter-rouge">:e filename</code> - Edit a file in a new buffer<br />
+<code class="language-plaintext highlighter-rouge">:e \**/*foo&lt;Tab&gt;</code> - <code class="language-plaintext highlighter-rouge">**</code> stands for any subdirectory, <code class="language-plaintext highlighter-rouge">&lt;Tab&gt;</code> denotes tab-completion<br />
+<code class="language-plaintext highlighter-rouge">:next \**/*.dat</code> - open multiple files (with some extension)<br />
+<code class="language-plaintext highlighter-rouge">:b4</code> - switch to buffer number <br />
+<code class="language-plaintext highlighter-rouge">:bn</code> - switch to next buffer in the buffer list<br />
+<code class="language-plaintext highlighter-rouge">:bp</code> - switch to previous buffer in the buffer list<br />
+<code class="language-plaintext highlighter-rouge">:bf</code> - switch to first buffer in the buffer list<br />
+<code class="language-plaintext highlighter-rouge">:bl</code> - switch to last buffer in the buffer list<br />
+<code class="language-plaintext highlighter-rouge">:b foo&lt;Tab&gt;</code> - switch by buffer name with tab-completion<br />
+<code class="language-plaintext highlighter-rouge">:b#</code> - switch to the alternate file<br />
+<code class="language-plaintext highlighter-rouge">:bnext</code> (or :bn) - go to next buffer<br />
+<code class="language-plaintext highlighter-rouge">:bprev</code> (of :bp) - go to previous buffer<br />
+<code class="language-plaintext highlighter-rouge">:bd</code> - delete a buffer (close a file)<br />
+<code class="language-plaintext highlighter-rouge">:sp filename</code> - Open a file in a new buffer and split window<br />
+<code class="language-plaintext highlighter-rouge">ctrl+ws</code> - Split window<br />
+<code class="language-plaintext highlighter-rouge">ctrl+ww</code> - switch between window<br />
+<code class="language-plaintext highlighter-rouge">ctrl+wq</code> - Quit a window<br />
+<code class="language-plaintext highlighter-rouge">ctrl+wv</code> - Split windows vertically<br />
+<code class="language-plaintext highlighter-rouge">:ls</code> - show list of loaded buffer<br /></p>
+
+<h3 id="running-external-prompt-bash-commands-in-vim">Running external prompt (bash) commands in vim</h3>
+<p><code class="language-plaintext highlighter-rouge">:!command</code> - show results of <code class="language-plaintext highlighter-rouge">command</code> executed outside of vi (temporarily)
+<code class="language-plaintext highlighter-rouge">:read !command</code> - puts results of <code class="language-plaintext highlighter-rouge">command</code> into buffer at the cursor line<br />
+<strong><em>Note:</em></strong> This means that you can effectively make <code class="language-plaintext highlighter-rouge">vi</code> into a powerful “modern” IDE!</p>
+
+  </div>
+</div>
+
+
+
+    <div class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<a href="/sitemap/">Sitemap</a>
+
+<!-- Support for MatJax -->
+<script defer src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" id="MathJax-script"></script>
+
+<!-- Support for Mermaid -->
+<script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({startOnLoad:true, theme:'default'});
+    await mermaid.run({querySelector:'code.language-mermaid'});
+</script>
+
+<!-- end custom footer snippets -->
+
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+    
+      <li><a href="https://github.com/enordquist"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+    
+    
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">
+  &copy; 2025 Erik Nordquist, Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.<br />
+  Site last updated 2025-12-23
+</div>
+
+      </footer>
+    </div>
+
+    <script type="module" src="http://localhost:4000/assets/js/main.min.js"></script>
+
+
+
+
+  </body>
+</html>
+

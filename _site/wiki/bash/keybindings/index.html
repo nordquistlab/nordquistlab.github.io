@@ -1,0 +1,652 @@
+
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+
+<meta charset="utf-8">
+
+
+
+<!-- begin SEO -->
+
+
+
+
+
+
+
+
+
+<title>Shell Keybindings - Erik Nordquist</title>
+
+
+
+<meta name="description" content="a super useful set of shortcuts">
+
+
+
+
+
+  <meta property="article:published_time" content="2025-12-23T22:52:23-05:00">
+
+
+
+  <link rel="canonical" href="http://localhost:4000/wiki/bash/keybindings/">
+
+
+
+
+
+  
+
+  
+
+
+
+
+
+
+  <script type="application/ld+json">
+    {
+      "@context" : "http://schema.org",
+      "@type" : "Person",
+      "name" : "Erik Nordquist",
+      "url" : "http://localhost:4000",
+      "sameAs" : null
+    }
+  </script>
+
+
+
+  <meta name="google-site-verification" content="XMDyCXHz5iTsxhJEKqFysPiwsdRQHa2G28LEOhuiuUI" />
+
+
+
+
+  <meta name="yandex-verification" content="a90237c6d4ab2595">
+
+<!-- end SEO -->
+
+<!-- Open Graph protocol data (https://ogp.me/), used by social media -->
+<meta property="og:locale" content="en-US">
+<meta property="og:site_name" content="Erik Nordquist"> 
+<meta property="og:title" content="Shell Keybindings">
+
+  <meta property="og:type" content="article">
+
+
+  <meta property="og:description" name="description" content="a super useful set of shortcuts">
+
+
+  <meta property="og:url" content="http://localhost:4000/wiki/bash/keybindings/">
+
+
+
+
+
+<!-- end Open Graph protocol -->
+
+<link href="http://localhost:4000/feed.xml" type="application/atom+xml" rel="alternate" title="Erik Nordquist Feed">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="http://localhost:4000/assets/css/main.css">
+
+    
+
+<!-- start custom head snippets -->
+
+<!-- Free Font Awesome 7 delivery mechanism -->
+<script src="https://kit.fontawesome.com/33cbdefaa7.js" crossorigin="anonymous"></script>
+
+<!-- NGLViewer -->
+<script src="https://unpkg.com/ngl@latest/dist/ngl.js"></script>
+
+<!-- Support for Academicons -->
+<link rel="stylesheet" href="http://localhost:4000/assets/css/academicons.css"/>
+
+<!-- favicon -->
+<link rel="apple-touch-icon" sizes="57x57" href="http://localhost:4000/images/favicon/apple-touch-icon-57x57.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="60x60" href="http://localhost:4000/images/favicon/apple-touch-icon-60x60.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="72x72" href="http://localhost:4000/images/favicon/apple-touch-icon-72x72.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="76x76" href="http://localhost:4000/images/favicon/apple-touch-icon-76x76.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="114x114" href="http://localhost:4000/images/favicon/apple-touch-icon-114x114.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="120x120" href="http://localhost:4000/images/favicon/apple-touch-icon-120x120.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="144x144" href="http://localhost:4000/images/favicon/apple-touch-icon-144x144.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="152x152" href="http://localhost:4000/images/favicon/apple-touch-icon-152x152.png?v=M44lzPylqQ">
+<link rel="apple-touch-icon" sizes="180x180" href="http://localhost:4000/images/favicon/apple-touch-icon-180x180.png?v=M44lzPylqQ">
+<link rel="icon" type="image/png" href="http://localhost:4000/images/favicon/favicon-32x32.png?v=M44lzPylqQ" sizes="32x32">
+<link rel="icon" type="image/png" href="http://localhost:4000/images/favicon/android-chrome-192x192.png?v=M44lzPylqQ" sizes="192x192">
+<link rel="icon" type="image/png" href="http://localhost:4000/images/favicon/favicon-96x96.png?v=M44lzPylqQ" sizes="96x96">
+<link rel="icon" type="image/png" href="http://localhost:4000/images/favicon/favicon-16x16.png?v=M44lzPylqQ" sizes="16x16">
+<link rel="manifest" href="http://localhost:4000/images/manifest.json?v=M44lzPylqQ">
+<link rel="mask-icon" href="http://localhost:4000/images/safari-pinned-tab.svg?v=M44lzPylqQ" color="#000000">
+
+<!-- end custom head snippets -->
+
+  </head>
+
+  <body>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+    
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav">
+        <button><span class="navicon"></span></button>
+        <ul class="visible-links">
+          <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="http://localhost:4000/">Erik Nordquist</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/research/">Research</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/publications/">Publications</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/teaching/">Teaching</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/cv/">CV</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/news/">News</a></li>
+          
+            
+            <li class="masthead__menu-item"><a href="http://localhost:4000/wiki/">Wiki</a></li>
+          
+          <li id="theme-toggle" class="masthead__menu-item persist tail">
+            <a role="button" aria-labelledby="theme-icon"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="Light/Dark mode"></i></a>
+          </li>
+        </ul>
+        <ul class="hidden-links hidden"></ul>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+    
+
+
+
+<div id="main" role="main">
+  
+
+
+  <div class="sidebar sticky">
+  
+
+
+
+<div itemscope itemtype="http://schema.org/Person">
+
+  <div class="author__avatar">
+    
+    	<img src="http://localhost:4000/images/profile.jpg" class="author__avatar" alt="Erik Nordquist"  fetchpriority="high" />
+    
+  </div>
+
+  <div class="author__content">
+    <h3 class="author__name">Erik Nordquist</h3>
+    
+    <p class="author__bio">Postdoctoral Research Fellow</p>
+  </div>
+
+  <div class="author__urls-wrapper">
+    <button class="btn btn--inverse">Follow</button>
+    <ul class="author__urls social-icons">
+      <!-- Font Awesome icons / Biographic information  -->
+      
+      
+        <li class="author__desktop"><i class="fas fa-fw fa-building-columns icon-pad-right" aria-hidden="true"></i>UM Baltimore</li>
+      
+      
+      
+        <li><a href="mailto:enordquist@rx.umaryland.edu"><i class="fas fa-fw fa-envelope icon-pad-right" aria-hidden="true"></i>Email</a></li>
+      
+
+      <!-- Font Awesome and Academicons icons / Academic websites -->
+      
+            
+      
+        <li><a href="https://scholar.google.com/citations?hl=en&user=50NIkf0AAAAJ"><i class="ai ai-google-scholar ai-fw icon-pad-right"></i>Google Scholar</a></li>
+      
+            
+      
+      
+        <li><a href="http://orcid.org/0000-0001-9139-0152"><i class="ai ai-orcid ai-fw icon-pad-right"></i>ORCID</a></li>
+      
+                              
+      
+      
+      
+      
+      
+
+      <!-- Font Awesome icons / Repositories and software development -->
+      
+            
+            
+      
+        <li><a href="https://github.com/enordquist"><i class="fab fa-fw fa-github icon-pad-right" aria-hidden="true"></i>GitHub</a></li>
+      
+            
+            
+
+      <!-- Font Awesome icons / Social media -->
+              
+      
+      
+            
+      
+                  
+                  
+      
+            
+            
+      
+        <li><a href="https://www.linkedin.com/in/erik-nordquist"><i class="fab fa-fw fa-linkedin icon-pad-right" aria-hidden="true"></i>LinkedIn</a></li>
+            
+      
+            
+                  
+            
+      
+            
+            
+      
+              
+      
+                      
+      
+      
+        <li><a href="https://www.youtube.com/@eriknordquist"><i class="fab fa-fw fa-youtube icon-pad-right" aria-hidden="true"></i>YouTube</a></li>
+      
+            
+    </ul>
+  </div>
+</div>
+
+  
+  </div>
+
+
+  <!-- Begin content block -->
+  <div class="archive">
+    
+
+      <h1 class="page__title">Shell Keybindings</h1>
+      
+        
+        <a href="/wiki/bash/">↑ Up</a>
+      
+
+    
+    <p>On most shells, including bash, there is a set of incredibly simple and powerful keyboard shortcuts that you should learn and get comfortable using. I’ve copied this cheatsheet from <a href="https://gist.github.com/tuxfight3r/60051ac67c5f0445efee">here</a>:</p>
+
+<p><img src="https://raw.githubusercontent.com/fliptheweb/bash-shortcuts-cheat-sheet/master/moving_cli.png" alt="visual cheetsheet" /></p>
+
+<h2 id="moving">Moving</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>command</th>
+      <th>description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ctrl + a</td>
+      <td>Goto BEGINNING of command line</td>
+    </tr>
+    <tr>
+      <td>ctrl + e</td>
+      <td>Goto END of command line</td>
+    </tr>
+    <tr>
+      <td>ctrl + b</td>
+      <td>move back one character</td>
+    </tr>
+    <tr>
+      <td>ctrl + f</td>
+      <td>move forward one character</td>
+    </tr>
+    <tr>
+      <td>alt + f</td>
+      <td>move cursor FORWARD one word</td>
+    </tr>
+    <tr>
+      <td>alt + b</td>
+      <td>move cursor BACK one word</td>
+    </tr>
+    <tr>
+      <td>ctrl + xx</td>
+      <td>Toggle between the start of line and current cursor position</td>
+    </tr>
+    <tr>
+      <td>ctrl + ] + x</td>
+      <td>Where x is any character, moves the cursor forward to the next occurance of x</td>
+    </tr>
+    <tr>
+      <td>alt + ctrl + ] + x</td>
+      <td>Where x is any character, moves the cursor backwards to the previous occurance of x</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="edit--other">Edit / Other</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>command</th>
+      <th>description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ctrl + d</td>
+      <td>Delete the character under the cursor</td>
+    </tr>
+    <tr>
+      <td>ctrl + h</td>
+      <td>Delete the previous character before cursor</td>
+    </tr>
+    <tr>
+      <td>ctrl + u</td>
+      <td>Clear all / cut BEFORE cursor</td>
+    </tr>
+    <tr>
+      <td>ctrl + k</td>
+      <td>Clear all / cut AFTER cursor</td>
+    </tr>
+    <tr>
+      <td>ctrl + w</td>
+      <td>delete the word BEFORE the cursor</td>
+    </tr>
+    <tr>
+      <td>alt + d</td>
+      <td>delete the word FROM the cursor</td>
+    </tr>
+    <tr>
+      <td>ctrl + y</td>
+      <td>paste (if you used a previous command to delete)</td>
+    </tr>
+    <tr>
+      <td>ctrl + i</td>
+      <td>command completion like Tab</td>
+    </tr>
+    <tr>
+      <td>ctrl + l</td>
+      <td>Clear the screen (same as clear command)</td>
+    </tr>
+    <tr>
+      <td>ctrl + c</td>
+      <td>kill whatever is running</td>
+    </tr>
+    <tr>
+      <td>ctrl + d</td>
+      <td>Exit shell (same as exit command when cursor line is empty)</td>
+    </tr>
+    <tr>
+      <td>ctrl + z</td>
+      <td>Place current process in background</td>
+    </tr>
+    <tr>
+      <td>ctrl + _</td>
+      <td>Undo</td>
+    </tr>
+    <tr>
+      <td>ctrl + x ctrl + u</td>
+      <td>Undo the last changes. ctrl+ _ does the same</td>
+    </tr>
+    <tr>
+      <td>ctrl + t</td>
+      <td>Swap the last two characters before the cursor</td>
+    </tr>
+    <tr>
+      <td>esc + t</td>
+      <td>Swap last two words before the cursor</td>
+    </tr>
+    <tr>
+      <td>alt + t</td>
+      <td>swap current word with previous</td>
+    </tr>
+    <tr>
+      <td>esc + .</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>esc + _</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>alt + [Backspace]</td>
+      <td>delete PREVIOUS word</td>
+    </tr>
+    <tr>
+      <td>alt + &lt;</td>
+      <td>Move to the first line in the history</td>
+    </tr>
+    <tr>
+      <td>alt + &gt;</td>
+      <td>Move to the end of the input history, i.e., the line currently being entered</td>
+    </tr>
+    <tr>
+      <td>alt + ?</td>
+      <td>display the file/folder names in the current path as help</td>
+    </tr>
+    <tr>
+      <td>alt + *</td>
+      <td>print all the file/folder names in the current path as parameter</td>
+    </tr>
+    <tr>
+      <td>alt + .</td>
+      <td>print the LAST ARGUMENT (ie “vim file1.txt file2.txt” will yield “file2.txt”)</td>
+    </tr>
+    <tr>
+      <td>alt + c</td>
+      <td>capitalize the first character to end of word starting at cursor (whole word if cursor is at the beginning of word)</td>
+    </tr>
+    <tr>
+      <td>alt + u</td>
+      <td>make uppercase from cursor to end of word</td>
+    </tr>
+    <tr>
+      <td>alt + l</td>
+      <td>make lowercase from cursor to end of word</td>
+    </tr>
+    <tr>
+      <td>alt + n</td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td>alt + p</td>
+      <td>Non-incremental reverse search of history.</td>
+    </tr>
+    <tr>
+      <td>alt + r</td>
+      <td>Undo all changes to the line</td>
+    </tr>
+    <tr>
+      <td>alt + ctl + e</td>
+      <td>Expand command line.</td>
+    </tr>
+    <tr>
+      <td>~[TAB][TAB]</td>
+      <td>List all users</td>
+    </tr>
+    <tr>
+      <td>$[TAB][TAB]</td>
+      <td>List all system variables</td>
+    </tr>
+    <tr>
+      <td>@[TAB][TAB]</td>
+      <td>List all entries in your /etc/hosts file</td>
+    </tr>
+    <tr>
+      <td>[TAB]</td>
+      <td>Auto complete</td>
+    </tr>
+    <tr>
+      <td>cd -</td>
+      <td>change to PREVIOUS working directory</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2 id="history">History</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>command</th>
+      <th>description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ctrl + r</td>
+      <td>Search backward starting at the current line and moving ‘up’ through the history as necessary</td>
+    </tr>
+    <tr>
+      <td>crtl + s</td>
+      <td>Search forward starting at the current line and moving ‘down’ through the history as necessary</td>
+    </tr>
+    <tr>
+      <td>ctrl + p</td>
+      <td>Fetch the previous command from the history list, moving back in the list (same as up arrow)</td>
+    </tr>
+    <tr>
+      <td>ctrl + n</td>
+      <td>Fetch the next command from the history list, moving forward in the list (same as down arrow)</td>
+    </tr>
+    <tr>
+      <td>ctrl + o</td>
+      <td>Execute the command found via Ctrl+r or Ctrl+s</td>
+    </tr>
+    <tr>
+      <td>ctrl + g</td>
+      <td>Escape from history searching mode</td>
+    </tr>
+    <tr>
+      <td>!!</td>
+      <td>Run PREVIOUS command (ie <code class="language-plaintext highlighter-rouge">sudo !!</code>)</td>
+    </tr>
+    <tr>
+      <td>!vi</td>
+      <td>Run PREVIOUS command that BEGINS with vi</td>
+    </tr>
+    <tr>
+      <td>!vi:p</td>
+      <td>Print previously run command that BEGINS with vi</td>
+    </tr>
+    <tr>
+      <td>!n</td>
+      <td>Execute nth command in history</td>
+    </tr>
+    <tr>
+      <td>!$</td>
+      <td>Last argument of last command</td>
+    </tr>
+    <tr>
+      <td>!^</td>
+      <td>First argument of last command</td>
+    </tr>
+    <tr>
+      <td>^abc^xyz</td>
+      <td>Replace first occurance of abc with xyz in last command and execute it</td>
+    </tr>
+  </tbody>
+</table>
+
+<h1 id="kill-a-job">Kill a job</h1>
+
+<p>n = job number, to list jobs, run <code class="language-plaintext highlighter-rouge">jobs</code></p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">kill</span> %n
+</code></pre></div></div>
+
+<p>Example:</p>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">kill</span> %1
+</code></pre></div></div>
+
+<h2 id="references">References</h2>
+
+<ol>
+  <li>http://cnswww.cns.cwru.edu/php/chet/readline/readline.html</li>
+  <li>https://github.com/fliptheweb/bash-shortcuts-cheat-sheet/blob/master/README.md</li>
+  <li>https://gist.github.com/tuxfight3r/60051ac67c5f0445efee</li>
+</ol>
+
+  </div>
+</div>
+
+
+
+    <div class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<a href="/sitemap/">Sitemap</a>
+
+<!-- Support for MatJax -->
+<script defer src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" id="MathJax-script"></script>
+
+<!-- Support for Mermaid -->
+<script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({startOnLoad:true, theme:'default'});
+    await mermaid.run({querySelector:'code.language-mermaid'});
+</script>
+
+<!-- end custom footer snippets -->
+
+        
+
+
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    
+      <li><strong>Follow:</strong></li>
+    
+    
+      <li><a href="https://github.com/enordquist"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+    
+    
+    
+  </ul>
+</div>
+
+
+<div class="page__footer-copyright">
+  &copy; 2025 Erik Nordquist, Powered by <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.<br />
+  Site last updated 2025-12-23
+</div>
+
+      </footer>
+    </div>
+
+    <script type="module" src="http://localhost:4000/assets/js/main.min.js"></script>
+
+
+
+
+  </body>
+</html>
+

@@ -1,0 +1,15 @@
+# Authors
+# if not specified in post, then site author is used (as on every page)
+
+Zoe Nordquist:
+  name            : "Zoe Nordquist"
+  uri             : "https://zoe-elena.com"
+  bio             : "Artist and Musician. Don't create what you see, create what you know"
+  avatar          : "zoe.jpg"
+  youtube         : "@justzoeelena307"
+  instagram       : "just_zoeeelena"
+
+Nordquist family:
+  name        : "Nordquist family"
+  bio         : "Est. 2020"
+  avatar      : "nordquist-family.jpg"

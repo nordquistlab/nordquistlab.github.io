@@ -7,7 +7,7 @@ author: Nordquist Lab
 ---
 
 <img align='left' width='150' style="padding: 5px; border-radius: 50%; border: 1px solid white; object-fit: cover; margin: 10px" alt="Erik Profile" src="/images/profile.jpg">
-**Assistant Professor** of Chemistry and Biochemistry<br>
+<!-- **Assistant Professor** of Chemistry and Biochemistry<br> -->
 <br>
 **Ph.D.** Chemistry, University of Massachusetts Amherst<br>
 **B.S.** Chemistry and Physics, The College of Idaho<br>
@@ -20,7 +20,7 @@ Where I've been:
 **Postdoc at University of Maryland, Baltimore**
 <div style="text-align: justify">
 <img align='right' width='200' style='padding-left: 10px' alt='Baltimore Inner Harbor at Nighttime' src='/images/NighttimeBaltimore.jpg'>
-Prior to my appointment at CC in 2027, I held an NIH T32 Postdoctoral Fellowship in Alex MacKerell's <a href="https://mackerell.umaryland.edu">lab</a> at the University of Maryland, Baltimore (Inner Harbor on a clear December evening). My research focused on developing methods in computer-aided drug design (CADD), especially in the context of cancer biology. I worked on collaborative teams designing covalent inhibitors, PROTACs/Molecular Glues, Dengue Virus inhibitors, topoisomerase inhibitors, and other targets.
+<!-- Prior to my appointment at CC in 2027, -->I held an NIH T32 Postdoctoral Fellowship in Alex MacKerell's <a href="https://mackerell.umaryland.edu">lab</a> at the University of Maryland, Baltimore (Inner Harbor on a clear December evening). My research focused on developing methods in computer-aided drug design (CADD), especially in the context of cancer biology. I worked on collaborative teams designing covalent inhibitors, PROTACs/Molecular Glues, Dengue Virus inhibitors, topoisomerase inhibitors, and other targets.
 </div>
 
 **PhD, UMass Amherst. Amherst, Massachusetts**

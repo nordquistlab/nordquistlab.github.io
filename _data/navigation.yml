@@ -6,15 +6,18 @@
 main:
   - title: "Research"
     url: /research/
- 
+
+  - title: "People"
+    url: /people/
+
   - title: "Publications"
     url: /publications/
 
-  - title: "Teaching"
-    url: /teaching/    
+#  - title: "Teaching"
+#    url: /teaching/    
  
-  - title: "CV"
-    url: /cv/
+#  - title: "CV"
+#    url: /cv/
 
   - title: "News"
     url: /news/
@@ -25,5 +28,4 @@ main:
   - title: "Wiki"
     url: /wiki/
 
-  - title: "People"
-    url: /people/
+

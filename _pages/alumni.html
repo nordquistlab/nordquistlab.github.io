@@ -1,0 +1,22 @@
+---
+layout: archive
+title: "Nordquist Lab Alumni"
+permalink: /alumni/
+author: Nordquist Lab
+---
+
+{% include base_path %}
+
+{% assign alumni = site.people | where: "status", "Alumni" %}
+
+{% assign alumni_groups = alumni | group_by_exp: "person", "person.alumni_year" %}
+
+{% for group in alumni_groups reversed %}
+  <h2 class="archive__subtitle">{{ group.name }}</h2>
+
+  {% assign posts = group.items | sort: "title" %}
+
+  {% for post in posts %}
+    {% include archive-single.html %}
+  {% endfor %}
+{% endfor %}

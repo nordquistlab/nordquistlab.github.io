@@ -2,7 +2,6 @@
 layout: archive
 title: "Nordquist Lab Group Photos"
 permalink: /group-photos/
-author: Nordquist Lab
 ---
 
 {% include base_path %}

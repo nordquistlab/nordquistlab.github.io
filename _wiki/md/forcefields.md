@@ -9,22 +9,32 @@ pinned: true
 order: 3
 ---
 
-The MD Force Field is the term used to refer to what the equation used to obtain forces acting on particles in molecular mechanics simulations. Often, the fundamental equation written down in papers is a Potential Energy equation (below), where the forces are obtained by the first derivative. In this page I only list all-atom additive force fields, although many other MM force fields exist (polarizable, coarse-grained, etc). A critical component is the so-called "general" force field, which refers to a set of parameters and/or method for generating parameters for arbitrary small molecules such as drugs.
+The MD Force Field is the term used to refer to what the equation used to obtain forces acting on particles in molecular mechanics simulations. Often, the fundamental equation written down in papers is a Potential Energy equation (below), where the forces are obtained by the first derivative. In this page I only list all-atom additive force fields, although many other MM force fields exist (polarizable, coarse-grained, etc). The functional form of the force field equation is usually split into two parts: bonded terms, and non-bonded (through space) terms. Think about what kinds of experimental data could be used to determine these parameters.
+
+1. Bonded terms:
+  - bond ($$r$$) and angle ($$\theta$$) vibrations
+  - dihedrals ($$\phi$$) vibrations and rotations
+  - other terms not shown here (Urey-Bradley, impropers, CMAP)
+2. Non-bonded terms:
+  - Coulombic potential ($$q$$): charge-charge interactions
+  - Lennard-Jones potential ($$\epsilon$$, $$R_{min}$$): liquid properties, e.g. density, heats of vaporization, solvation
+
 
 $$
 \begin{aligned}
-V_{\text{total}} &= 
-\sum_{\text{bonds}} k_b (r - r_0)^2
-+ \sum_{\text{angles}} k_\theta (\theta - \theta_0)^2
-+ \sum_{\text{Urey--Bradley}} k_{\mathrm{ub}} (r_{13} - r_{13}^0)^2 \\
-&\quad + \sum_{\text{dihedrals}} \sum_{n} \frac{K_{\phi,n}}{2}\big[1 + \cos(n\phi - \delta_n)\big]
-+ \sum_{\text{impropers}} k_\omega (\omega - \omega_0)^2  + \sum_{\text{CMAP}} V_{\mathrm{CMAP}}(\phi,\psi) \\
+V_{\text{total}} &= \sum_{\text{bonds}} k_b (r - r_0)^2 + \sum_{\text{angles}} k_\theta (\theta - \theta_0)^2
++ \sum_{\text{dihedrals}} \sum_{n} \frac{K_{\phi,n}}{2}\big[1 + \cos(n\phi - \delta_n)\big] \\
 &\quad + \sum_{i<j}^{\text{nonbonded}} \left\{ 
 \varepsilon_{ij}\left[\left(\frac{R_{\min,ij}}{r_{ij}}\right)^{12} - 2\left(\frac{R_{\min,ij}}{r_{ij}}\right)^{6}\right]
 + \frac{q_i q_j}{4\pi \varepsilon_0 r_{ij}}
-\right\}.
+\right\}
 \end{aligned}
 $$
+
+<!--
++ \sum_{\text{Urey-Bradley}} k_{\mathrm{ub}} (r_{13} - r_{13}^0)^2 \\
++ \sum_{\text{impropers}} k_\omega (\omega - \omega_0)^2  + \sum_{\text{CMAP}} V_{\mathrm{CMAP}}(\phi,\psi) \\
+-->
 
 ## MD Force Fields
 1. **CHARMM** (CHemistry At Harvard Macromolecular Mechanics)
@@ -34,6 +44,7 @@ $$
   - [documentation](https://academiccharmm.org/documentation)
   - [forum](https://forums-academiccharmm.org/)
   - [CGenFF](https://cgenff.com) Charmm General FF
+    - A critical component is the so-called "general" force field, often both a set of parameters (and method for generating them) for arbitrary small molecules such as drug molecules.
 1. **AMBER** (Assisted Model Building and Energy Refinement)
   - many variants for different purposes:
     - (a99SB-Disp)[https://pmc.ncbi.nlm.nih.gov/articles/PMC6003505/] for IDPs [D.E. Shaw Research](https://www.deshawresearch.com/)

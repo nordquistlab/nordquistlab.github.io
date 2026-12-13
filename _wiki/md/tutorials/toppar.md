@@ -92,7 +92,7 @@ You should continue to read through with `less`, but I've decided to make a pret
 |----|----|----|----|
 | OT | -0.1521 | 1.7682 | |
 |----|----|----|----|
-| SOD | -0.0469 | 1.41075 | ddG of -18.6 kcal/mol with K+ from S. Noskov [Lammoureux & Roux 2006 JPC B](https://drive.google.com/file/d/1gxJZeR35c7SFEKcBuRIDLm0tP5Si3JI3/view) |
+| SOD | -0.0469 | 1.41075 | ddG of -18.6 kcal/mol with K+ from S. Noskov |
 |----|----|----|----|
 | CLA | -0.1500 | 2.2700 | D. Beglovd and B. Roux, dA=-83.87+4.46 = -79.40 kcal/mol |
 |----|----|----|----|

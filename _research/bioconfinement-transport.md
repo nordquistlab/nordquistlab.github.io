@@ -1,6 +1,6 @@
 ---
 permalink: /research/bioconfinement-transport
-title: "Hydration in transport, dewetting, and ion channel function"
+title: "I. Hydration in transport, dewetting, and ion channel function"
 excerpt: "How does confinement regulate transport functions within pores and channels? <br/><img src='/images/BioConfinement-Transport.jpg' width='300'><br/>"
 category: Projects
 author_profile: true

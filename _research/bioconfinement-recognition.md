@@ -1,6 +1,6 @@
 ---
 permalink: /research/bioconfinement-recognition
-title: "Molecular recognition and drug binding"
+title: "II. Molecular recognition and drug binding"
 excerpt: "How do confined water molecules regulate molecular recognition in protein-ligand binding pockets and affect drug design? <br/><img src='/images/BioConfinement-Recognition.jpg' width='300'><br/>"
 category: Projects
 author_profile: true

@@ -1,6 +1,6 @@
 ---
 permalink: /research/bioconfinement-conformations
-title: "Conformational Regulation"
+title: "III. Conformational Regulation"
 excerpt: "Proteins are dynamic machines that change shape constantly as a key part of how they function! <br/><img src='/images/BioConfinement-Conformations.jpg' width='300'><br/>"
 category: Projects
 author_profile: true

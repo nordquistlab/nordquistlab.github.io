@@ -20,8 +20,8 @@ Proteins, the amazing molecular "machines" that perform most of the living cell'
 <br>
 As illustrated, this research program consists of three independent areas united around a central question: **How do the unique properties of water in confinement alter electrostatic interactions, driving biomolecular function?** Each area contains modular research questions which all contribute toward broadening our understanding of the molecular basis of human health and disease.
 
-**I. How does confinement regulate transport functions in pores and channels?** <br> We will use model nanopores and polarizable water to study the stability of water in nano-confinement, with nanopores of various sizes. Individual projects will investigate how pore shape, ions, cosolvents, and other environmental factors alter pore hydration. Student may also compare additive and polarizable simulation results.
+**I. Transport:** How does confinement regulate transport functions in pores and channels? [Read more.](/research/bioconfinement-transport)<br>
 
-**II. How do confined water molecules regulate molecular recognition in protein-ligand binding pockets?** <br> We will study water-mediated interactions in the binding pockets of protein bromodomains. Students will focus questions on comparing either different bromodomains or ligands. Again, direct comparison of polarization effects may also be of interest.
+**II. Recognition:** How do confined water molecules regulate molecular recognition in protein-ligand binding pockets? [Read more.](/research/bioconfinement-recognition)<br>
 
-**III. How do changes in hydration and polarization drive protein conformational changes?** <br> As a model system, we will use the transient opening of a cryptic pocket in a small enzyme (TEM-1) to study the electrostatic interactions and dynamics of the pocket. Projects will include the impact of water and small molecule binding, and mutations on pocket opening. These projects will likely involve enhanced sampling protocol development.
+**III. Conformational Regulation:** How do changes in hydration and polarization drive protein conformational changes? [Read more.](/research/bioconfinement-conformations)<br>

@@ -2,7 +2,7 @@
 title: "Erik Nordquist"
 layout: archive
 category: Faculty
-permalink: /people/erik
+permalink: /people/eriknordquist
 ---
 
 <!-- **Assistant Professor** of Chemistry and Biochemistry<br> -->

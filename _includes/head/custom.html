@@ -32,26 +32,32 @@
 <link rel="manifest" href="{{ base_path }}/images/manifest.json?v=M44lzPylqQ">
 <link rel="mask-icon" href="{{ base_path }}/images/safari-pinned-tab.svg?v=M44lzPylqQ" color="#000000">
 
-<!-- Schema.org Identity SEO -->
+<!-- Schema.org Lab Identity SEO -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://nordquistlab.org",
-  "name": "Erik Nordquist",
-  "alternateName": [
-    "Erik B. Nordquist"
-  ],
-  "url": "https://nordquistlab.org",
-  "sameAs": [
-    "https://orcid.org/0000-0001-9139-0152",
-    "https://scholar.google.com/citations?user=50NIkf0AAAAJ&hl=en&oi=ao",
-    "https://github.com/nordquistlab",
-    "https://eriknordquist.com",
-    "https://github.com/enordquist",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nordquistlab.org/#organization",
+      "name": "Nordquist Lab",
+      "url": "https://nordquistlab.org/",
+      "description": "Research in computational biophysics, biomolecular hydration, and polarization.",
+      "sameAs": [
+        "https://github.com/nordquistlab"
+      ],
+      "founder": {
+        "@id": "https://eriknordquist.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://eriknordquist.com/#person",
+      "name": "Erik Nordquist",
+      "url": "https://eriknordquist.com/"
+    }
   ]
 }
 </script>
-
 
 <!-- end custom head snippets -->

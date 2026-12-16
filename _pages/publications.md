@@ -7,12 +7,16 @@ author_profile: true
 
 {% include base_path %}
 
-
 <!--- reverse ordered list in html, not an 'easy' way to do this in markdown without another package -->
-<!---<br> --->
 <ol reversed>
 
+<div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;">
+  <span><b><sup>#</sup></b>Contributed equally.</span>
+  <span><u>Undergraduate mentees underlined</u>.</span>
+</div>
+
 <!--<h2 style='margin-top:0'>Peer-reviewed Articles</h2>-->
+<h3>University of Maryland Baltimore</h3>
 <hr>
 <h2 style='margin-top:0'>2026</h2>
 
@@ -20,7 +24,7 @@ author_profile: true
 <b>Nordquist E</b>, MacKerell A. Automated Pharmacophore Hypothesis Generator for SILCS-Pharm: ph4gen. <b>J. Comput. Aided Mol. Des.</b> 2026, 40, 250.
 <a href="https://doi.org/10.1007/s10822-026-00957-5">DOI</a>
 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13677103/">PMC</a>
-<a href="https://link.springer.com/collections/iifhjcjgii">Special collection</a> honoring Terry Stouch.
+<b><a href="https://link.springer.com/collections/iifhjcjgii">Memorial collection</a> honoring Terry Stouch.</b>
 <!--- <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMCxxxxx/">PMC</a> --->
 </li>
 
@@ -55,6 +59,10 @@ Patel R, <b>Nordquist E</b>, Polli J. Prediction of surfactant-mediated dissolut
 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11473228/">PMC</a>
 </li>
 
+<hr>
+<h3>University of Massachusetts Amherst</h3>
+<hr>
+
 <li>
 <b>Nordquist E</b>, Jia Z, Chen J. Small molecule NS11021 promotes BK Channel Activation by Increasing Inner Pore Hydration. <b>J. Chem. Inf. Model.</b> 2024, 64, 19, 7616–7625.  
 <a href="https://doi.org/10.1021/acs.jcim.4c01012">DOI</a>
@@ -87,14 +95,14 @@ Zhang L<sup>#</sup>, Barethiya S<sup>#</sup>, <b>Nordquist E</b>, Chen J. Machin
 <h2 style='margin-top:0'>2022</h2>
 
 <li>
-<b>Nordquist E</b>, Clerico E, Chen J, Gierasch L. Computationally-aided modeling of Hsp70-client interactions: past, present, and future. <b>J. Phys. Chem. B</b> 2022, 126, 36, 6780–6791.
+<b>Nordquist E</b>, Clerico E, Chen J, Gierasch L. Computationally-Aided Modeling of Hsp70-Client Interactions: Past, Present, and Future. <b>J. Phys. Chem. B</b> 2022, 126, 36, 6780–6791.
 <a href="https://doi.org/10.1021/acs.jpcb.2c03806">DOI</a>
 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10309085/">PMC</a>
-<a href="https://doi.org/10.1021/acs.jpcb.3c01417">Special collection</a> honoring Harold Scheraga.
+<b><a href="https://doi.org/10.1021/acs.jpcb.3c01417">Memorial collection</a> honoring Harold Scheraga.</b>
 </li>
 
 <li>
-<b>Nordquist E</b><sup>#</sup>, Schultz S<sup>#</sup>, Chen J. Using metadynamics to explore the free energy of dewetting in biologically-relevant nanopores. <b>J. Phys. Chem. B</b> 2022, 126, 34, 6428-6437 
+<b>Nordquist E</b><sup>#</sup>, <u>Schultz S</u><sup>#</sup>, Chen J. Using Metadynamics To Explore the Free Energy of Dewetting in Biologically-Relevant Nanopores. <b>J. Phys. Chem. B</b> 2022, 126, 34, 6428-6437 
 <a href="https://doi.org/10.1021/acs.jpcb.2c04157">DOI</a>
 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9932947/">PMC</a>
 </li>
@@ -122,9 +130,6 @@ Gong X, Chiricotto M, Liu X, <b>Nordquist E</b>, Feig M, Brooks C, Chen J. Accel
 <a href="https://doi.org/10.1007/978-3-032-07511-6_7">DOI</a>
 </li>
 </ol>
-
-
-<b><sup>#</sup></b>These authors contributed equally to the work.
 
 <b>DOI</b>: Digital Object Identifiers are a way to "permanently" reference an important work online. The reader can click on the DOI link and expect it to take you to the final work, even if the publisher has changed.
 

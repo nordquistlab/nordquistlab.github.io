@@ -3,7 +3,7 @@ layout: archive
 title: "Cirriculum Vitae"
 permalink: /cv
 author_profile: true
-last_updated: 2026-12-04
+last_updated: 2026-12-16
 redirect_from:
   - /resume
 ---

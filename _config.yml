@@ -29,7 +29,7 @@ author:
   employer         : # College
   location         : #
   uri              : #"nordquistlab.org" #"eriknordquist.com"
-  cv               : "/nordquistcv/"
+  cv               : "/cv"
 
   # Academic websites
   orcid            : "http://orcid.org/0000-0001-9139-0152"

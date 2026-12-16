@@ -1,12 +1,11 @@
 ---
 layout: archive
-title: "Nordquist Cirriculum Vitae"
-permalink: /nordquistcv/
+title: "Cirriculum Vitae"
+permalink: /cv
 author_profile: true
 last_updated: 2026-12-04
 redirect_from:
   - /resume
-  - /cv
 ---
 
 {% include base_path %}

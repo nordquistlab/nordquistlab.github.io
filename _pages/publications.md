@@ -117,7 +117,7 @@ Zhang L<sup>#</sup>, Barethiya S<sup>#</sup>, <b>Nordquist E</b>, Chen J. Machin
 <hr>
 <h2 style='margin-top:0'>2020</h2>
 <li>
-Gong X, Chiricotto M, Liu X, <b>Nordquist E</b>, Feig M, Brooks C, Chen J. Accelerating the generalized born with molecular volume and solvent accessible surface area implicit solvent model using graphics processing units. <b>J. Comput. Chem.</b> 2020, 41, 830–838. 
+Gong X, Chiricotto M, Liu X, <b>Nordquist E</b>, Feig M, Brooks C, Chen J. Accelerating the Generalized Born with Molecular Volume and Solvent Accessible Surface Area Implicit Solvent Model Using Graphics Processing Units. <b>J. Comput. Chem.</b> 2020, 41, 830–838. 
 <a href="https://doi.org/10.1002/jcc.26133">DOI</a>
 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7076882/">PMC</a>
 </li>
